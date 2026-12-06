@@ -1,0 +1,6 @@
+**
+!Dockerfile
+!requirements.txt
+!broker.py
+!api.py
+!worker.py
